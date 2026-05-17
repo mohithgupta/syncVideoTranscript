@@ -1,0 +1,144 @@
+.panel {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-height: 0;
+  padding: 20px;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 16px;
+  flex-shrink: 0;
+}
+
+.headerActions {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.undoRedoButton {
+  width: 28px;
+  height: 28px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  background: white;
+  color: var(--color-text);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+  transition: background 0.15s, border-color 0.15s;
+}
+
+.undoRedoButton:hover:not(:disabled) {
+  background: var(--color-bg);
+  border-color: var(--color-muted);
+}
+
+.undoRedoButton:disabled {
+  opacity: 0.3;
+  cursor: default;
+}
+
+.title {
+  font-size: 14px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: var(--color-text);
+}
+
+.skipButton {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 6px 12px;
+  font-size: 12px;
+  font-weight: 500;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  background: white;
+  color: var(--color-text);
+  cursor: pointer;
+  transition: background 0.15s, border-color 0.15s, opacity 0.15s;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.skipButtonVisible {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.skipButton:hover {
+  background: var(--color-bg);
+  border-color: var(--color-muted);
+}
+
+.skipIcon {
+  font-size: 14px;
+}
+
+.transcript {
+  flex: 1;
+  overflow-y: auto;
+  line-height: 1.8;
+  font-size: 15px;
+  user-select: text;
+  cursor: text;
+  word-break: break-word;
+}
+
+.transcript::-webkit-scrollbar {
+  width: 4px;
+}
+
+.transcript::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.transcript::-webkit-scrollbar-thumb {
+  background: var(--color-border);
+  border-radius: 2px;
+}
+
+.chunk {
+  line-height: 1.8;
+  padding-bottom: 2px;
+}
+
+.word {
+  display: inline;
+  padding: 2px 0px;
+  cursor: pointer;
+  overflow: hidden;
+}
+
+.word:hover {
+  background: var(--color-selected);
+  border-radius: 3px;
+}
+
+.active {
+  background: var(--color-highlight);
+  border-radius: 3px;
+}
+
+.active:hover {
+  background: var(--color-highlight);
+}
+
+.skipped {
+  text-decoration: line-through;
+  color: var(--color-skipped);
+}
+
+.selected {
+  background: var(--color-selected);
+  border-radius: 3px;
+}
