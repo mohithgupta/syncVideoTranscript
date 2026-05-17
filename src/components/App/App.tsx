@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from 'react';
+import { useEffect, useRef } from 'react';
 import { usePlayerStore } from '../../store/usePlayerStore';
 import { fetchTranscript, fetchVideoMetadata } from '../../api/mockApi';
 import { useKeyboardShortcuts } from '../../hooks/useKeyboardShortcuts';
@@ -10,7 +10,6 @@ import styles from './App.module.css';
 
 export function App() {
   const videoRef = useRef<HTMLVideoElement>(null);
-  const [sidebarCollapsed, setSidebarCollapsed] = useState(false);
 
   useKeyboardShortcuts(videoRef);
 

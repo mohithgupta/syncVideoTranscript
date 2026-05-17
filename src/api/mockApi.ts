@@ -52,7 +52,7 @@ function fetchVideoMetadataFromNetwork(): Promise<VideoMetadata> {
         duration: 24,
         width: 1920,
         height: 1080,
-        backgroundSrc: '/assets/background.svg',
+        backgroundSrc: '/assets/background.jpg',
       });
     }, 150);
   });

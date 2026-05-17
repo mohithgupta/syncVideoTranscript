@@ -264,7 +264,7 @@ export function TranscriptPanel({ videoRef }: TranscriptPanelProps) {
                   transform: `translateY(${virtualRow.start}px)`,
                 }}
               >
-                {wordIndices.map((wordIdx, i) => {
+                {wordIndices.map((wordIdx) => {
                   const word = transcript.words[wordIdx]!;
 
                   // Space tokens: render as plain text, not interactive
